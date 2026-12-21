@@ -8,7 +8,6 @@
 
 ## 截图
 
-（放一两张软件截图，有说服力）
 <img width="2048" height="2048" alt="logo-tm" src="https://github.com/user-attachments/assets/6d1ba325-8ff7-4830-813b-c4f330cab010" />
 <img width="1264" height="681" alt="纯文本笔记" src="https://github.com/user-attachments/assets/0869439f-6d7f-42d9-b9eb-20a6669084a4" />
 <img width="1266" height="713" alt="笔记详情" src="https://github.com/user-attachments/assets/1f5ad7dd-7cc8-4a24-bd15-7d49b41fd26f" />
